@@ -1,6 +1,6 @@
 {
   "name": "crawlora/chesscom",
-  "description": "Crawlora Chess.com API client with 26 endpoints for puzzles, player and club resources, tournaments, and public team matches",
+  "description": "PHP client for Crawlora's hosted Chess.com API. Access puzzles, player and club resources, tournaments, and public team matches.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -43,6 +43,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=chesscom-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-chesscom",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=chesscom-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-chesscom/blob/main/php/README.md"
   }
 }

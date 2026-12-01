@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-chesscom"
 version = "0.1.1"
-description = "Crawlora Chess.com API client with 26 endpoints for puzzles, player and club resources, tournaments, and public team matches"
+description = "Python client for Crawlora's hosted Chess.com API. Access puzzles, player and club resources, tournaments, and public team matches."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "chesscom", "chess-com", "chesscom-api", "chess-com-api", "chesscom-scraper", "chess-com-scraper", "chesscom-data", "chess-com-data", "chesscom-puzzles", "chesscom-player-club-resources", "chesscom-tournaments", "chesscom-public-team-matches"]
 requires-python = ">=3.10"

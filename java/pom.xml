@@ -8,7 +8,7 @@
   <version>0.1.1</version>
   <packaging>jar</packaging>
   <name>Crawlora Chess.com Java Client</name>
-  <description>Java client for Crawlora's hosted Chess.com API, with puzzles, player and club resources, tournaments, and public team matches. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted Chess.com API. Access puzzles, player and club resources, tournaments, and public team matches. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=chesscom-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=chesscom-java-organization-homepage</organizationUrl></developer></developers>
