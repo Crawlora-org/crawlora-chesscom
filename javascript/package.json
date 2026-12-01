@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/chesscom",
   "version": "0.1.1",
-  "description": "Crawlora Chess.com API client with 26 endpoints for puzzles, player and club resources, tournaments, and public team matches",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted Chess.com API. Access puzzles, player and club resources, tournaments, and public team matches.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=chesscom-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-chesscom/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "chesscom", "chess-com", "chesscom-api", "chess-com-api", "chesscom-scraper", "chess-com-scraper", "chesscom-data", "chess-com-data", "chesscom-puzzles", "chesscom-player-club-resources", "chesscom-tournaments", "chesscom-public-team-matches"],

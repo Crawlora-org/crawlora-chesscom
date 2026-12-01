@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-chesscom"
   spec.version = Crawlora::Chesscom::VERSION
   spec.summary = "Chess.com API client for Crawlora (26 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Chess.com API. Covers puzzles, player and club resources, tournaments, and public team matches across 26 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Chess.com API. Access puzzles, player and club resources, tournaments, and public team matches. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
